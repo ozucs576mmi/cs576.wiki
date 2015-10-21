@@ -1,1 +1,2 @@
+## Project Reco
 Reco is a web service which filters, corrects and makes recommendations whenever a probable incorrectly spelled (meaningless) word given by the user. (like a Google search expression recommendation).
